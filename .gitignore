@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# PyInstaller build output
+build/
+dist/
+*.spec
+
+# The built EXE is published as a GitHub release, not kept in the git history.
+*.exe
+
+# Test output
+Output/
+test_output/

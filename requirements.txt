@@ -1,0 +1,3 @@
+# Needed to build the standalone EXE.
+# The extractor itself runs on a plain Python install with no extra packages.
+PyInstaller>=6.0
