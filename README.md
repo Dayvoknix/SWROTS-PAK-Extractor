@@ -12,12 +12,6 @@ A program that extracts the `.pak` archive files from
 
 ---
 
-## What it does, in one sentence
-
-You give it a `.pak` file. It gives you all the stuff that was inside.
-
----
-
 ## How to use it
 
 1. Find your game folder.
